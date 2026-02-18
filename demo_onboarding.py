@@ -118,7 +118,7 @@ def render_onboarding() -> None:
     col1, col2, col3 = st.columns([1, 1, 1])
     with col2:
         if st.button(
-            "Save Local Baseline & Continue",
+            "Continue",
             key="save_profile",
             use_container_width=True,
         ):
